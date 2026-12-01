@@ -1,0 +1,16 @@
+# New
+Friends are hanging out: when someone starts a voice room in your space while you're not in a call, Windows tells you ("Roze is in Lounge"). Click it to open the room. Quiet on do not disturb and in muted spaces; switch it off in Your profile
+Call recap: calls of 5 minutes or more end with how long you talked and with whom
+Ctrl+K: jump to any channel, voice room or conversation by typing a few letters
+Chat commands everyone sees: /roll (or /roll 20, /roll 2d6), /flip, /pick pizza, tacos, sushi, /shrug, /tableflip, /unflip, /lenny
+# Hearing each other
+With SteelSeries Sonar, voices now play on Sonar Chat. Tandem used to send them to the headset's own chat channel, which stays silent while Sonar runs
+No more voice freezes from Tandem writing its log file at a bad moment
+A headset that cuts out for a second comes back on the same device, instead of switching to another one and back
+# Video while gaming
+Game mode lightens far less: friends' video stays up to 720p at full smoothness when Tandem is on your other screen (it was 360p, showing about half the frames)
+Your camera keeps 15 fps while a game covers Tandem (was 5)
+A camera that another app is using no longer fills the log
+# New friends
+Opening an invite shows Create an account first, and a failed log-in explains how to make an account
+Someone who joins a space while friends are already in a voice room now connects to them straight away (fixed on the server, so it already works)
