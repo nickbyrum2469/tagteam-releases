@@ -1,0 +1,8 @@
+# Chats, cleaner
+Chats opens on all your conversations: direct messages, group chats and your spaces' channels, with All / Direct / Groups / Spaces at the top
+Click one to open it. The "< Chats" button at the top takes you back, and shows how many other chats have new messages
+The mouse's back button, Alt+Left and the Chats tab take you back too
+# Tandem's own Cut-out and Auto-frame
+Cut-out removes the background behind you, no green screen and no OBS plugin needed
+Auto-frame zooms in on you and follows you as you move
+Both are in Filters > Add filter, built into Tandem. Background Removal and Face Tracker filters from OBS switch over to them by themselves
