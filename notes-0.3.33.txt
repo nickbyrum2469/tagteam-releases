@@ -1,0 +1,6 @@
+# OBS plugins work again with OBS 33
+Updating OBS Studio to 33 switched off every OBS plugin in Tandem's Studio, like Background Removal and Face Tracker. Tandem now checks each plugin on its own, and these load again
+If a plugin really can't load, the Studio says why (for example, built for a newer OBS than Tandem's), not "not found"
+# Keeps up with OBS
+Tandem notices which OBS Studio is installed and when it's updated
+Importing scenes from a newer OBS works: anything newer comes over using the closest version Tandem has, and the import summary says what changed
