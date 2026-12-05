@@ -1,0 +1,10 @@
+# Chats is for chatting
+Chats always shows your conversations: direct messages, group chats and your spaces' channels, newest first. It no longer switches to the call
+Filters at the top: All, Direct, Groups, Spaces, each with how many have something new
+In a call, a green bar at the top of Chats takes you back to it. Rooms where friends are hanging out show right there too, with a Join button
+Group chats show two of their people's faces
+# Calls live on Rooms
+Joining or opening a room shows the call on the Rooms page, with more space for everyone's video and a back arrow to every room
+The Rooms button takes you straight to your call when you're in one
+# Quieter
+The Studio lets go of your microphone while it's only making your camera picture for a call (the call has its own), so your headset isn't kept busy twice
