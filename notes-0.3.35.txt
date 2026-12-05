@@ -1,0 +1,3 @@
+# Smoother video while someone games
+When a friend played a game during a call, their video (and yours, on their screen) froze for a moment every couple of seconds. Tandem was stepping back too far for the game, so the game kept pushing its video work aside
+In a call, Tandem now keeps its normal priority while you game. Outside calls it still steps back so your game runs as smooth as possible
