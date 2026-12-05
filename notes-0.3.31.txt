@@ -1,0 +1,11 @@
+# Sharper, smoother video
+Every frame of a friend's 30 fps video is now shown. Some were being thrown away when they arrived in pairs, so you saw only 74-87% of them
+720p looks crisper: more bitrate for game footage and screens when the connection is clean (it still backs off on weaker connections)
+PCs with 8 threads or fewer now send 720p while gaming when the graphics card does the encoding (was 540p)
+# New
+Reactions: press the smile in the room's header and 😂 🔥 💀 👏 ❤️ 😮 floats up over your video for everyone
+Away: after 10 minutes without keyboard or mouse in a call, your tile shows 💤 Away until you're back
+/poll What tonight? Apex, Rocket League, Roblox: numbered choices with the vote reactions already on it
+Entrance sound: pick a soundboard clip in the soundboard menu and it plays to the room when you join
+Ask to join: on a friend's profile card while they're playing, one click asks if you can join their game
+Hours together: Analytics shows who you spent the most call time with this week, and your longest call
