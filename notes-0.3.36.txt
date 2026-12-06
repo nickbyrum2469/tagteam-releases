@@ -1,0 +1,13 @@
+# Message anyone
+Right-click someone (a message, the members list, their call tile) and pick Message
+Press Ctrl+K and type a name to message anyone you share a space with. People in your call come first
+The pencil button in Chats opens New message, with a one-click Message button by each person
+# Calmer Auto-frame
+No more zooming in and out while you sit still: it ignores small changes, glides instead of jumping, and holds the shot for a few seconds if it loses you
+New sliders: Dead zone, Smoothness, Hold when lost. New shots: Wide, and an off-centre cinematic position
+# Cleaner Cut-out
+Smoother edges that follow your hair and headset, stray bits of the room removed, steadier from frame to frame
+New: Grow / shrink edge, Edge detail, and "Behind you" to check it against green, a checkerboard or the mask itself
+Works on a camera scene shown inside another scene, after Auto-frame
+# Fixes
+Filter names and buttons no longer overlap
