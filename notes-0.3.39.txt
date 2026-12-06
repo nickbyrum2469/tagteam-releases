@@ -1,0 +1,6 @@
+# Discord chat and volumes
+Messages in Tandem's #general and the Discord lobby's chat now show up on both sides
+Right-click the Discord tile in a call to set the volume of each person talking from Discord
+On Discord, /tandem volume shows everyone talking from Tandem and sets each person's volume
+# Smaller fixes
+Camera label says "Camera ready" instead of "Camera on" when no camera is actually open
