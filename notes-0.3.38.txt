@@ -1,0 +1,5 @@
+# Console friends via Discord
+Friends on PS5 or Xbox can join from Discord's lobby channel and talk with your Tandem voice room
+The Discord bot joins only while someone is in the Tandem room, and leaves a few seconds after it empties
+The bridge's tile shows who on Discord is talking
+Smoother Discord audio: no more small clicks and drift
