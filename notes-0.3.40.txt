@@ -1,0 +1,8 @@
+# Auto-frame like OBS Face Tracker
+Auto-frame now follows your face the way your tuned OBS Face Tracker does, smooth with no pumping in and out
+New Corner cam and Big cam presets; your Gameplay and Chatting scenes are upgraded to them automatically
+When you leave the shot it holds for 5 seconds, then slowly eases out (or pick "Never" to hold like OBS)
+The doubled Auto-frame inside [Cam] Gameplay is switched off for you (a backup of your scenes is kept)
+# OBS import
+Imports your newest OBS setup: Wolf overlays drawn natively, colour LUTs, audio tracks and game backgrounds
+New one-click Focus, Calm and Safe switches in Studio
