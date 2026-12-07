@@ -1,0 +1,10 @@
+# Auto-frame
+Studio can now open a scene's own filters ("Scene filters..."), so the Auto-frame on [Cam] Gameplay is no longer hidden
+The extra Auto-frame copies shown on Gameplay, Just Chatting and Smoke Sesh are cleaned up (a backup of your scenes is kept)
+Turning on a second Auto-frame for the same camera switches the other one off, and Studio tells you where it was
+Sharper picture: in a call the camera keeps enough resolution for the zoom, and the zoom itself is sharper
+# Studio
+The Filters panel scrolls, so every setting can be reached in a small window
+# Calls
+Leave stays visible beside the call chat in small windows
+A friend who drops out of a call no longer lingers in your call stats
