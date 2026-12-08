@@ -1,0 +1,7 @@
+# Tandem Live
+A new look: calm and flat, so who's talking, who's live and what's new stand out
+Switch between Tandem Live and Classic any time in Settings > Look, from either look
+Focus mode in calls, a Live column, and Settings that no longer block the title bar
+# Camera
+Smart focus checks your focus once when the camera starts, across the whole lens range, so a camera that starts blurry gets sharp
+"Focus on me" searches the whole range too
