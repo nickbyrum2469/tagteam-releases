@@ -1,0 +1,11 @@
+# Cross bar
+A third look, styled after a games console's menu: Settings > Look now offers Tandem Live, Cross bar and Classic
+Cross bar has a flowing wave background that changes with the month and time of day, and its own sounds
+# Studio
+Click a source in the Sources list to select it; double-click to edit it
+Right-click a source in the list or in the preview for Edit, Filters, Rename, Fit, Fill, Center, Original size, order, Hide, Lock and Delete
+Right-click in the preview where sources overlap to pick the one hidden behind
+# Fixes
+Studio hotkeys (imported from OBS) now work with Tandem in the background or minimised, in games too, and the key still reaches the app you're in
+Report a problem now opens on top of Settings instead of behind it
+The Discord tile in calls only shows while someone is in the Discord channel
