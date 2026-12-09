@@ -1,0 +1,22 @@
+# Chat
+Message tools: save messages, view the raw text, see edit history, mention or react with one click, hide a message for yourself
+Send later, drafts kept per channel, mark all read, silent messages and replies that don't notify, a preview as you type
+Link previews, links to other messages, voice messages, favourite GIFs, time stamps that show in everyone's own time
+Settings > Chat: your own shortcuts ("brb" becomes "be right back"), tracking bits taken out of links, quick reactions
+# Calls
+A call timer, double-click a room to join, sound volume, read-aloud of new messages (off unless you turn it on), up to 300% volume per person
+What's playing on your PC (Spotify and others) above your name, with play/pause and skip, only on your PC
+# Spaces
+Roles with colours and permissions, an audit log, timeouts, AutoMod word filters, invites with limits, space folders
+Your space's own emoji and stickers, forum channels, a welcome screen, copy a space as a template, Discover public spaces
+Signed-in devices: see where you're signed in and sign one out; see whether friends are on PC or phone
+# Looks and profiles
+New looks in Settings > Look: Midnight, Frosted Glass (see-through over your own picture) and Plus; edit every colour; any font on your PC
+Profile banners and picture frames, an activity line, links to Steam, Twitch, YouTube and more, moving pictures
+Give anyone your own nickname and note (only you see them); choose when you show as idle
+A green count on Home of people you know online
+# Extensions
+Settings > Extensions: small programs that add to Tandem, only doing what you allow; they never see your login or other chats
+# Studio
+Studio engine updated to OBS 33.0.3 (security fix); it downloads once on first start
+Studio hotkeys start the Studio if it isn't running
