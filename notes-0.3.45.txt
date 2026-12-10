@@ -1,0 +1,6 @@
+# Calls
+Your video no longer gets stuck small and blurry for a whole call: once the connection is clean, it tries the next size up
+Friends whose connection keeps dropping bits of voice now stay protected longer, so their voice cuts out far less
+Catching up after a delay no longer clicks or skips in someone's voice
+# Camera
+Smart focus checks each lens position properly before locking, so the camera no longer starts blurry until a restart
