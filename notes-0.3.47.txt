@@ -1,0 +1,13 @@
+The Studio now runs on TagTeam's own engine. OBS isn't needed any more, and there's no big engine download.
+
+What runs on TagTeam's engine
+- Your scenes, cameras, screen and window capture, pictures, text, colours, video files and web pages.
+- Filters: colour, chroma key, luma key, sharpen, Cut-out, Auto-frame, the Color Looks (LUT), and all of TagTeam's effects.
+- Sound filters: noise suppression, noise gate, compressor, limiter, gain.
+- Transitions: fade, slide, swipe, fade to colour and stingers.
+- Wolf Den: the particle pages, transitions and chat alerts.
+- Recording, going live on YouTube, and your Studio picture in calls.
+
+Good to know
+- OBS plugins and OBS scripts don't run on TagTeam's engine.
+- If something looks wrong, you can go back to OBS in Studio settings > Engine (it takes effect the next time TagTeam starts). Please press F1 and tell us what happened.
