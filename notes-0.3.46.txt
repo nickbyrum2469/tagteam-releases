@@ -1,0 +1,25 @@
+Tandem is now TagTeam. Same app, same friends, same login: your settings, scenes and recordings move over by themselves the first time it starts.
+
+Smoother calls
+- Screen shares no longer climb past your internet's upload when they try a bigger picture (the lag that started partway through a show).
+- When a connection to a friend drops, it comes back about 10 seconds sooner.
+
+Accounts
+- New accounts add an email and confirm they're 13 or older and agree to the Terms and Privacy Policy. Existing accounts can add an email from the banner or their profile.
+- Forgot your password? Reset it with a code sent to your email.
+- Report to TagTeam: right-click a message or open someone's card to report harassment, spam or scams.
+- Report a problem is one key away: F1, or Help in the TagTeam menu.
+
+Studio
+- Shortcuts: set or change any key by pressing it, and add keys that switch scenes, show or hide a source, or start and stop streaming and recording. They work anywhere, even in a game.
+- Studio settings are grouped into Streaming, Video, Recording, Privacy and Shortcuts.
+
+Winter
+- An advent calendar in the TagTeam menu from December 14: a free gift every day until Christmas, like the new Holly, Candy cane, Snowflake and Lights frames, and snow over the app.
+
+Also
+- Full screen on a friend's video stays full screen (it used to close itself after a second or two).
+- Right-click anyone (member list or call tile) for a tidy menu: profile, message, mention, nickname, report, and in calls their video and volume.
+- Terms, Privacy and the Community Rules open right inside TagTeam.
+- A new button for folding the channel column.
+- Invite links now start with tagteam:// (old tandem:// links still work).
