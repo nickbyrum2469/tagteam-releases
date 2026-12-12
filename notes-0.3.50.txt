@@ -1,0 +1,4 @@
+Two fixes for the new Studio engine.
+
+- Your camera no longer goes missing in calls. On some graphics cards, the picture friends (and your own tile) got could lose the camera and labels in blocks while the Studio itself looked right.
+- You can click your desktop again while TagTeam is open. With a web page in your Studio (a label or an overlay page), an invisible TagTeam window sat over the main screen's desktop and took every click there.
