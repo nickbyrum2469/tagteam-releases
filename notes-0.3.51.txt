@@ -1,0 +1,14 @@
+Make it yours, the basics, Studio overlays, and a Studio that matches OBS more closely.
+
+New
+- Make it yours: a picture, banner, colour and tagline for your space, and channel topics. Profile styles: pronouns, card colours, name styles and fonts, moving effects, and five new picture frames (Royal, Toxic, Sakura, Galaxy, Pulse).
+- New Profile Setup and Edit Profile pages.
+- Living backgrounds, and celebrations: confetti, balloons, hearts, snow and fireworks.
+- The basics: pinned messages, events with "I'm going", mark as unread, timed mutes, forward a message, and block someone on this PC.
+- Studio overlays: a gallery of lower thirds, camera frames, chat box, alerts, clock and more, with snapping guides while you drag.
+
+Studio (new engine)
+- Importing from OBS again replaces what the last import brought in, instead of adding "CAM 2", "CAM 3". If you have copies, import once more to clear them.
+- Editing a source (another camera, screen, file, web address or text), the camera size and frame-rate lists, renaming a scene and "Add existing source" work again.
+- Colour correction, the green screen (chroma key) and anything see-through now look the way they did in OBS. They were measured against OBS and were visibly off.
+- Problem reports include your scene layout (names, positions and sizes only), so layout problems can be reproduced.
