@@ -1,0 +1,9 @@
+More fixes for the new Studio engine.
+
+- Studio shortcuts work again (and shortcuts you add or change work straight away).
+- Fixed purple, staticky lines on friends' video: when your call picture changed size, a few old pictures could slip in with the new ones.
+- One camera shown in several scenes is opened once (two openings made it fail on some PCs).
+- OBS shader filters that add space around the camera (shadows, floating frames) draw it, and the camera sits where it did in OBS.
+- A big scene collection no longer squashes the Studio preview: the lists scroll in their own space and stay the size you drag them to.
+- The Studio rests when nothing uses it: the camera turns off until a call, a recording or the Studio needs it.
+- The camera button works on the new engine.
