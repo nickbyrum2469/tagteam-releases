@@ -1,0 +1,8 @@
+Fixes for the new Studio engine, from your first day on it.
+
+- Filters on a whole scene work again (like an Auto-frame on a camera scene): your camera follows you and is framed as before.
+- Cameras cropped with OBS's Crop / Pad in pixel sizes stay inside their borders.
+- OBS shader filters (camera rims, rounded frames, fades) now run on TagTeam's engine.
+- A mic or speakers saved from OBS or another PC that isn't plugged in now uses your default device instead of staying silent.
+
+Still on the way: shader shadows that reach past the edge of the camera are cut off for now.
