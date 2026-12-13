@@ -1,0 +1,22 @@
+Long messages, steadier calls, and fixes for the chat beside a call and the Cut-out.
+
+Chat
+- Messages can be 20,000 characters now, and nothing is ever cut off: anything longer goes out as several messages in order. The box tells you when that will happen.
+- The chat beside a call no longer slides under the videos and off the window when the "Add an email" bar is showing.
+
+Calls
+- Server updates are announced: a countdown appears across the top of TagTeam, and afterwards you are put back in your call within a second or two, by itself.
+- One friend's bad connection no longer lowers what you send to everyone.
+- Fewer picture restarts on NVIDIA cards: a smaller picture size has to be needed for a few seconds before TagTeam switches to it.
+- The voice leveler handles loud peaks better.
+- If the network part of TagTeam crashes, the app restarts and rejoins your call.
+
+Studio (new engine)
+- One-time clean start for OBS imports: scenes and shortcuts that came from OBS are cleared once (a backup is kept), so duplicates from earlier imports are gone. Open Studio and choose Import from OBS to bring them back fresh. Scenes you made in TagTeam stay.
+- Screen capture follows its monitor: after Windows rearranged the monitors (a game changing the display, a monitor sleeping) a screen source could show another monitor's picture, small in a corner of a black frame, or freeze. It now notices and starts again by itself.
+- Cut-out: the mask now sits on the exact picture it was made from, so it no longer trails behind a moving head.
+- Cut-out and Auto-frame cost less while a game is running or when only a call uses the picture.
+- After importing from OBS, TagTeam sends a report with the imported scenes (positions, sizes, filters and shader code; no file paths), so import problems can be fixed without anyone exporting anything. It follows the "send logs automatically" setting.
+
+Safety
+- Uploaded pictures are checked for size before they are opened, edited and scheduled messages follow the same timeout and AutoMod rules as new ones, and password-reset codes can't be guessed over and over.
