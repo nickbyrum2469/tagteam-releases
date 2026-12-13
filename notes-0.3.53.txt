@@ -1,0 +1,6 @@
+Two fixes for importing from OBS on 0.3.52.
+
+- TagTeam no longer freezes after an import with Wolf Den scenes. The particle page was being rebuilt on every frame, which locked the app up while such a scene showed and drew plain stars over everything.
+- "Checking that everything runs" now finishes after an import instead of staying on screen, and the import report is sent as intended (if "send logs automatically" is on).
+
+If you imported on 0.3.52 you don't need to import again: your scenes are fine and draw properly after this update.
