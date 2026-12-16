@@ -1,0 +1,29 @@
+Faster files, smoother calls, and a big clean-up from a full click-through.
+
+Files
+- Big files (8 MB and up) now download over four connections at once, and upload the same way. One hiccup on the line slows a quarter of the file instead of all of it.
+- A download that stops carries on with only the parts it was missing.
+- The server also handles long-distance connections better, so files move faster for everyone.
+
+Calls
+- Friends' 60 fps video now shows all 60 pictures a second (it was showing about half).
+- Video no longer uses twice the bitrate it should after switching from 30 to 60 fps.
+- After lost packets the picture comes back faster instead of freezing for seconds.
+- Call and Video buttons in direct messages and group chats.
+- Mute or deafen before a call and you join the way you set it. The room lobby has a "Join muted" box.
+
+Chat
+- Thread replies send again (Enter sends, and there's a send button).
+- @mentions: Tab no longer throws away what you typed.
+- Forward opens a proper window you can close with Esc.
+- Your status shows correctly everywhere (it always said Online).
+- No more false "You're no longer in the group chat" after signing back in.
+- Emoji search finds far more ("cat", "dog"...), and the picker has section tabs.
+- Send a GIF from your PC from the GIF button.
+- Enter works in every form (new space, join, new channel, rename).
+
+Account
+- New Settings > Account: edit your profile, password and devices, log out.
+- Log out asks first.
+- A wrong password no longer flips the screen to "Create an account".
+- Emails from TagTeam say where to write for help: tagteamsupport@gmail.com
