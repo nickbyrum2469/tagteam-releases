@@ -1,0 +1,12 @@
+Send files straight to a friend's PC.
+
+# Send directly
+- In a conversation with one friend, press "Send directly" next to the + by the message box and pick a file.
+- They get Accept / Decline. Once they accept, the file goes straight from your PC to theirs: as fast as your two connections allow, any size, nothing stored on the server.
+- They need to be online and on this version.
+- The file is checked when it arrives and saved in their Downloads only if it's complete and exact, with Open and Show in folder.
+- Either of you can cancel; nothing half-finished is left behind.
+- If your networks can't connect straight, it goes through TagTeam's relay, or you can send it through the server instead with one click.
+
+# Also
+- The "What's new" list shows its section headings properly.
