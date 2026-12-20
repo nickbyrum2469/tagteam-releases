@@ -1,0 +1,7 @@
+Smoother calls when someone's internet gets busy.
+
+# Calls
+- When your internet is busy (a download, a stream, someone else on your Wi-Fi), TagTeam notices friends' video arriving late or broken and asks everyone for a smaller picture until it's clear again. No more laggy, jumpy video while you download.
+- Your video slows down as soon as your upload starts filling up, before anything gets lost, instead of after.
+- Your video to several friends leaves at an even pace instead of in bursts, so a small upload doesn't back up and your voice isn't held up behind it.
+- It goes back to full quality on its own once your connection has room.
