@@ -1,0 +1,14 @@
+Screen sharing works again, and frozen video fixes itself.
+
+# Fixes
+- Sharing your screen no longer closes TagTeam the moment you pick a screen. It now runs on TagTeam's own engine.
+- If a friend's video freezes, TagTeam notices within a few seconds and asks for a fresh picture, and rebuilds the video player if that doesn't help.
+- TagTeam keeps itself in memory during calls, streams and recordings, so a busy PC doesn't freeze it.
+- If TagTeam ever does crash, it saves a crash report that comes with your next log, so we can fix it fast.
+
+# Chat
+- Right-click any text box for Cut, Copy, Paste and Select all. Paste works for pictures and files too.
+
+# Getting around
+- With the side panel hidden, a thin strip still shows your rooms, with busy ones lit up. Click a room to open it, double-click to join.
+- The side panel button has a clearer icon, and clicking Space or Home brings the panel back.
