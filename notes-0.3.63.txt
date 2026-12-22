@@ -1,0 +1,25 @@
+Jayton redesigned the call page and the Studio, and you can hold a key to talk through a friend's mic.
+
+# Calls
+- One bar along the bottom with a word under every button. It's there on every page, so you can mute or leave from anywhere, and "Back to call" takes you back.
+- Focus shows just the person you clicked. Move the mouse to get the buttons back, or press Esc to leave.
+- The arrow under the big picture hides the small ones.
+- If you leave a private call muted or deafened, you join the next one that way too.
+
+# Studio
+- Scenes and what's in them are on the left, with a bigger canvas and your sound along the bottom.
+- Canvas size, output and Import from OBS are under Setup.
+
+# Talk through a friend's mic
+- Pick a key in Settings > Voice & video, then hold it while you watch a friend in a call.
+- They can answer "Yes, this call", "Always" or "Not now". You can take "Always" back in Settings.
+- For the key, both of you need this version.
+
+# Fixes
+- A screen share picked while your camera was already on could stay blank for friends. The window you pick is now exactly the one they see.
+- Joining a call could take 8 to 10 seconds to connect. That's fixed.
+- Frozen video recovers sooner.
+- TagTeam warns you in a call when your PC is almost out of memory, and says which program is using it.
+
+# Sizes
+- Everything is a bit bigger. To change it, open Edit profile and look for "Size of everything".
