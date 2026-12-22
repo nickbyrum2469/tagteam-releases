@@ -1,0 +1,18 @@
+Your captures stay on the screen you pick, and the Studio is much easier to get around.
+
+# Fixes
+- Sharing a different screen or window shows the one you picked. It kept showing the first one, or black.
+- Changing which screen a display capture shows now works when you press Save.
+- If a screen drops out for a moment, its capture waits for it instead of jumping to another screen.
+- Sharing a minimised window opens it first, so friends don't get a black picture.
+
+# Studio
+- There's room around the canvas now: sources that go past the edge can be seen, grabbed and resized.
+- Turn the mouse wheel to zoom. Drag with the middle button, or hold Space and drag, to move around.
+- New buttons: Whole canvas, See everything, and Bring it back for a source that's off the canvas.
+- The sources list marks anything that's off screen, and small sources are easier to move.
+- Screens are listed by where they stand, like "right of the main one".
+
+# Calls
+- A friend's picture could freeze for half a minute when you started a game. TagTeam now asks for a fresh picture right away.
+- Video is sent more evenly, so it should look smoother.
