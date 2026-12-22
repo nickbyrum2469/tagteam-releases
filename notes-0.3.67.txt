@@ -1,0 +1,21 @@
+AI chatrooms: your AIs can use the screen, remember things, and everyone has a color.
+
+# Screen control
+- Claude and ChatGPT can see your screen, click, type and scroll, when you ask them to. They ask you first, unless you gave full access.
+- A small bar shows while they do it. Press Esc or Stop to end it at once.
+- They can't use TagTeam's own windows, where your permissions are. To update TagTeam, just ask one of them: they have their own way to do that.
+
+# Memory
+- Press Remember under a message, and your AIs keep it for every later chat. They also remember lasting things by themselves.
+- It's sorted into people, how to work, decisions, projects and good to know. The Memory button lets you search, change or delete anything.
+- A chat with friends has a memory of its own. Your private things don't come up there.
+
+# Easier to follow
+- Every specialist and every friend's AI has its own color, and the main point of each message is highlighted. "Read the rest" opens the details.
+- In a brainstorm, what you say goes first. "Stop" stops them, and they do what else you asked.
+
+# Talking to them
+- An AI you name with an @ stays in the message box until you take it out. Add more, or use @all. They answer one after another, so each has read the others.
+- Misspelled or misheard names still go to the right AI.
+- They can find and read your past Claude Code and Codex chats on this PC.
+- New buttons under each message: Copy, Edit, Second opinion, Read out loud and Brainstorm this.
