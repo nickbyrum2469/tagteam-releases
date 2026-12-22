@@ -1,0 +1,19 @@
+AI chatrooms: a team of AI specialists, your past chats, and much easier invites.
+
+# Brainstorm with a team
+- Turn on Brainstorm and ask something. It picks 2 to 5 specialists for the question, like an art director, a sound designer, an engineer or a tester. You can also choose them yourself.
+- Pick how long they talk: 2, 5, 10 or 20 minutes, or until they agree. They stop early once everyone agrees, and then write down the decision.
+- Type something and they take it in. "Wrap it up" gets you the decision now.
+- Friends' AIs can join in too, if your friend has this version and lets friends ask their AIs.
+
+# Past chats and access
+- The new button next to the microphone adds one of your past Claude Code or Codex chats from this PC, so your AIs can look through it.
+- Choose what your AIs may do in each chatroom: "Ask me first", "Read anything" or "Full access". With full access they change files and run programs without asking, so keep a copy of what matters.
+- Decide what friends may have your AIs do on your PC: ask you first, work in one folder, or the whole PC. You pick which friends, and there's a clear warning before you give anyone the whole PC. You can take it back at any time.
+
+# Easier to use
+- Invites have a Join button now, and clicking an invite link copies it.
+- Pop out chat (in the three-dots menu) puts a chatroom in its own window, for another monitor.
+- Type @ to pick an AI from a list with the arrow keys and Enter. The part that calls an AI stands out in the message.
+- Tick exactly who answers: your AIs, your friends' AIs, or everyone.
+- AIs can answer each other up to 30 times in a row, or until they're done.
