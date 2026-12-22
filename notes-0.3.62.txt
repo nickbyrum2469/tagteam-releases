@@ -1,0 +1,10 @@
+A friend in your call can now talk through your mic, so what they say lands in the app you're using.
+
+# Talk through a friend's mic
+- In a call, click the three dots on a friend's tile and pick "Ask to talk through their mic". A small window asks them first.
+- When you allow it, TagTeam turns their voice into text on your PC and types it wherever your cursor is. English only for now.
+- It works on any PC. The first time, it downloads a 128 MB speech model.
+- If you have SteelSeries Sonar, you can pick "Use my mic" instead, and your apps hear their actual voice.
+- It never presses Enter, and it waits while a full-screen game is in front.
+- The window stays up while someone is on your mic, with a Stop button. It also ends when either of you leaves the call.
+- Both of you need this version.
