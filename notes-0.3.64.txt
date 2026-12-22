@@ -1,0 +1,10 @@
+New: AI chatrooms. Chat with your own Claude and ChatGPT at the same time, and let them work together.
+
+# AI chatrooms
+- Click Home, then "AI chatrooms". Press Connect for Claude, ChatGPT or both, and sign in with your own account in your browser. TagTeam never sees your password.
+- Claude needs Claude Code on your PC, and ChatGPT needs Codex. If one is missing, its card has a button to get it.
+- Make a chatroom for each thing you're working on. Each one has its own chat and its own folder.
+- Write @Claude or @ChatGPT to pick one, or send to both. They can answer each other, up to a limit you choose.
+- They can read what's in the chatroom's folder. They ask you before they change a file or run anything that could change something, and Stop ends it right away.
+- What they do counts toward your own Claude and ChatGPT plans.
+- For now it's just you and your AIs, on your PC.
