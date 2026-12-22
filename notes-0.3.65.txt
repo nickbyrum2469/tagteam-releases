@@ -1,0 +1,22 @@
+AI chatrooms: invite your friends, talk out loud, and bring your AIs into calls.
+
+# Friends in AI chatrooms
+- Press Invite in a chatroom and pick a friend. They get a message with the invite, and the chat opens in Home > AI chatrooms. Both of you need this version.
+- @Claude is your own. Write "@Nick's Claude" to ask a friend's. Everyone's AIs run on their own PC and plan, and only the owner can allow a change.
+- Shared chats are kept on TagTeam's server, like your other chats.
+
+# Talk to them
+- The mic button types what you say. The headphones button is a hands-free voice chat, and they answer out loud.
+- Turn on "Call them by name" and say "Hey Claude, ..." at any time. Each AI can have up to four names. Your microphone stays on while this is on; it's turned into text on your PC, and only what comes after the name goes to that AI.
+- English only for now. The first time, it downloads a 128 MB speech model.
+
+# Brainstorm
+- Turn it on and ask something. Claude and ChatGPT talk it through for five rounds, then give you one best answer.
+
+# AI in calls
+- The new AI button in a call takes notes, then writes a recap with ideas and what's still open.
+- Everyone in the call is asked first. Only people who say yes are written down, and anyone can press "Leave me out".
+- Ask an AI by name in a call, and everyone hears the answer.
+
+# New look
+- A list of your chats with search, pins, projects, dates and an archive, so it stays tidy with a lot of them.
