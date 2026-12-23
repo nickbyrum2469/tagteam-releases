@@ -1,0 +1,19 @@
+Your AIs answer out loud in about a second, sound a lot better, and tell you what they're doing.
+
+# Talking with your AIs
+- A fast model answers right away. Bigger jobs go to the strong one, and you hear the result when it's done.
+- New natural voices. Pick one for Claude and one for ChatGPT (the first time, about 115 MB is downloaded).
+- Your words show up while you say them, and you can talk over an answer to stop it.
+- In a call they notice when you talk to them, and stay quiet when you talk to each other.
+
+# Seeing what they do
+- Instead of "Running a command" you see what it's for, how long it takes, and the last few steps. Point at a step to see the exact command.
+- An AI whose plan is used up is left alone until it's back.
+
+# Calls
+- A friend's voice on a shaky connection comes through whole, a moment later, instead of with holes.
+- A friend who keeps losing your voice gets a smaller picture, so your voice gets through.
+
+# Fixed
+- Picking the chat for AI notes no longer closes the panel, and it starts on the chat you have open.
+- The same fix for picking a model and your entrance sound.
