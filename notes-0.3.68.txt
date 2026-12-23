@@ -1,0 +1,24 @@
+AI chatrooms, all new: a live room, answers like real pages, pictures, Undo, and one project folder for everyone.
+
+# The new room
+- Everyone in the chat is a light at the top. Whoever talks glows. Click an AI to pick whether it answers you.
+- Answers appear word by word, and the AIs reply and react to each other.
+- Paste, drop or pick pictures and files. The AIs see your pictures and can send their own.
+- The grey text in the message box is a guess at your next message. Tab takes it.
+
+# For every day
+- Answers show headings, lists, tables and colored code with a Copy button. You can select all of it.
+- See what an AI changed in the work folder, and undo it. What it did outside that folder can't be undone here.
+- Write while they work: they read it at their next step. "Stop" stops them.
+- Pick the model and how long each AI thinks, and see how much of your plan is used.
+- Full access no longer asks when you ask for something. Without it, a question nobody answers is skipped after a minute and a half.
+- Public web pages open without a question.
+
+# Working together
+- In a chat with friends, press Files, then "Share this folder". Everyone gets the same files and each other's changes. It needs Git (free) on every PC.
+- Passwords (.env), keys and files over 25 MB are never shared. Your AIs may run programs from a shared folder, so only join with people you trust.
+
+# Memory and calls
+- Your AIs find things by meaning now, not only by the same words. A small model downloads once for that.
+- With AI notes on in a call, an AI can answer your questions while you talk. Everyone is still asked first.
+- The AIs can check TagTeam for problems and change its sound and size settings.
