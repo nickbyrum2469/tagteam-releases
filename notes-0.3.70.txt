@@ -1,0 +1,46 @@
+Steadier calls, faster file sending, AI chatrooms that can take over your everyday work, and streaming anywhere.
+
+# Streaming
+- Go live on YouTube, Twitch, Kick, Facebook, Instagram, TikTok or any other server, on several at once.
+- It says "Connecting" until you're really live, and tells you why when it can't.
+
+# Your AIs in a call
+- They answer several seconds sooner.
+- They hear you much better. The new speech model is about 650 MB and downloads by itself the first time, on PCs with enough memory.
+- Each one has its own tile that shows when it's listening, thinking or talking.
+- "Only hear me up close" keeps the TV and people next to you out of it (Settings > Voice & video).
+
+# AI chatrooms
+- Pick up a chat from the Claude app and go on with it here. The original stays as it is.
+- See the plan while they work, step by step.
+- They can check each other's work: one looks over and tries out what the other changed.
+- They follow your project's own rules and skills, and Claude can use the tools you already set up.
+- Choose what new chats may do without asking.
+
+# Sending files
+- Sending a new version of something only sends the parts that changed.
+- Send a whole folder at once.
+- Files make room for your call while you're in one.
+
+# Calls
+- When a connection has a bad moment, video steps down right away and comes back in small steps.
+- Voice always goes first. If it still breaks up, video pauses until the voice is clean again.
+- The picture stays in step with the voice.
+- A frozen picture now says why.
+- Lost bits of a voice get more time to arrive, so there are fewer holes.
+- Reconnects within seconds when your internet comes back.
+- The call buttons keep their names in a small window.
+
+# Studio
+- Recordings and streams keep every picture, with sound and picture together. A slow upload no longer makes the recording worse (with a graphics card that can record).
+- Undo for moving, resizing and cropping (Ctrl+Z).
+- A closed game, a frozen camera or an unplugged mic comes back by itself.
+- Shortcuts work while you hold Shift or Ctrl.
+
+# Everywhere else
+- Windows' own pop-ups (network access and so on) say TagTeam instead of tandem.
+- Automatic camera framing follows you better.
+- Separate Log in and Create an account screens, and tidier settings.
+- Moderators get Kick and Ban, with a second click to be sure.
+- Long messages scroll inside the box, and scrolling up keeps your place.
+- Winter frames come from the calendar again.
