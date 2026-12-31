@@ -1,0 +1,29 @@
+Steadier calls on bad internet, and playtest mode: your AI listens while you test your game and writes the list.
+
+# Calls on bad internet
+- When video gets lost on the way, your friends' PCs now rebuild it instead of freezing. In our tests on a very bad line, the picture stood still about 20% of the time instead of 79%.
+- Friends in the same house now need only one copy of your video. One PC passes it on to the other, so your upload has more room. You can turn it off in Settings > Voice & video.
+- TagTeam now really sends less when your internet struggles. On some graphics cards it kept sending just as much.
+- Voices stay more complete when the connection drops out.
+- Rebuilt pictures come more than half a second late on a very bad line, then catch up.
+- Both people need this version for the rebuilding to work.
+
+# Playtest mode
+- In a call: the AI button, tick "Playtest: list every bug and idea", then Start the playtest. Everyone is asked first, and only people who say yes are written down.
+- One of your AIs keeps a list while you play and talk: bugs, things to change, ideas, what you decided and what you're still debating, with who said it.
+- "Show the list" opens it at any time. Tick things off, change them, add your own or copy it.
+- When the call ends, the AI goes through everything once more and puts the finished list in the chat, with what it would fix first.
+- The next playtest goes on with the same list: what's fixed gets ticked off, what's still broken stays.
+- Your AIs can read the list, fix things from it and tick them off.
+- It uses some of your Claude or ChatGPT plan, about once a minute while you talk.
+
+# Screenshot key
+- Press F12 in a call, or with TagTeam in front, for a picture of the screen you're on. During your own playtest it goes on the list.
+- The first time, you choose whether these pictures also go to TagTeam's logs, so problems can be looked into. If you say no, they stay on your PC.
+- Pick another key or turn it off in Settings > Voice & video.
+
+# AI chatrooms
+- Your AIs can search everything you ever said in your Claude and Codex chats on this PC, also in other words or with typos.
+- Bring in several chats at once: a chat and its forks become one chatroom.
+- Brainstorm: the first two plans are written without seeing each other, and one AI has to try to break a decision before it counts.
+- Each thinking level says what it's good for.
